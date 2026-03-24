@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-FOCG851027MTSLNR00
+FOCG851027MTSLNR00
